@@ -10,7 +10,19 @@
     <p>Open Console</p>
 
     <!-- <script src="modul/callback.js"></script>    -->
-    <script src="modul/promise.js"></script>
-    <!-- <script src="modul/asyncawait.js"></script> -->
+    <!-- <script src="modul/promise.js"></script> -->
+     <!-- <script src="modul/asyncawait.js"></script> -->
+     <script>
+        console.log("+++ REST PARAMETER +++");
+        function sum (...params){
+            let total = 0;
+            for (const param of params){
+              total += param;
+
+            }
+            return total;
+        }
+        console.log (sum (70,37,95,68,82));
+     </script>
 </body>
 </html>

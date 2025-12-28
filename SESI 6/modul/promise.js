@@ -14,6 +14,7 @@ function masakMie(rasa) {
 }
 
 // JALANKAN
+console.log ("==== PROMISE ====");
 console.log("Raza mencuci piring");
 masakMie("soto ").then((mie)=> {
     console.log("Zara: " + mie)

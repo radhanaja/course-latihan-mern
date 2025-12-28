@@ -12,6 +12,7 @@ function hidangkan (Mie){
 }
 
 // JALANKAN
+console.log ("==== CALLBACK ====");s
 console.log("Kakak mencuci piring");
 masakMie("rendang jogja", hidangkan);
 console.log("Kakak: piring sudah bersih, ayo makan ");
